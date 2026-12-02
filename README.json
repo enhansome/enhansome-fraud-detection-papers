@@ -310,7 +310,7 @@
                 "open_issues": 0,
                 "owner": "Roytsai27",
                 "repo": "Dual-Attentive-Tree-aware-Embedding",
-                "stars": 71,
+                "stars": 72,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:35:11.048Z"
@@ -1041,7 +1041,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T20:30:02.886Z",
+    "last_updated": "2026-12-02T04:58:31.449Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of data mining papers about fraud detection.",
@@ -1053,7 +1053,7 @@
       "open_issues": 3,
       "owner": "benedekrozemberczki",
       "repo": "awesome-fraud-detection-papers",
-      "stars": 1845,
+      "stars": 1846,
       "topics": [
         "churn",
         "classification",
