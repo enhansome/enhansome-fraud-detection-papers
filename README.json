@@ -86,7 +86,7 @@
                 "open_issues": 0,
                 "owner": "AI4Risk",
                 "repo": "antifraud",
-                "stars": 352,
+                "stars": 354,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:35:11.048Z"
@@ -310,7 +310,7 @@
                 "open_issues": 0,
                 "owner": "Roytsai27",
                 "repo": "Dual-Attentive-Tree-aware-Embedding",
-                "stars": 72,
+                "stars": 73,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:35:11.048Z"
@@ -338,7 +338,7 @@
                 "open_issues": 1,
                 "owner": "safe-graph",
                 "repo": "DGFraud",
-                "stars": 766,
+                "stars": 768,
                 "topics": [
                   "anomaly-detection",
                   "datamining",
@@ -421,7 +421,7 @@
                 "open_issues": 1,
                 "owner": "safe-graph",
                 "repo": "DGFraud",
-                "stars": 766,
+                "stars": 768,
                 "topics": [
                   "anomaly-detection",
                   "datamining",
@@ -470,7 +470,7 @@
                 "open_issues": 1,
                 "owner": "safe-graph",
                 "repo": "DGFraud",
-                "stars": 766,
+                "stars": 768,
                 "topics": [
                   "anomaly-detection",
                   "datamining",
@@ -575,7 +575,7 @@
                 "open_issues": 1,
                 "owner": "safe-graph",
                 "repo": "DGFraud",
-                "stars": 766,
+                "stars": 768,
                 "topics": [
                   "anomaly-detection",
                   "datamining",
@@ -624,7 +624,7 @@
                 "open_issues": 1,
                 "owner": "safe-graph",
                 "repo": "DGFraud",
-                "stars": 766,
+                "stars": 768,
                 "topics": [
                   "anomaly-detection",
                   "datamining",
@@ -735,7 +735,7 @@
                 "open_issues": 1,
                 "owner": "safe-graph",
                 "repo": "DGFraud",
-                "stars": 766,
+                "stars": 768,
                 "topics": [
                   "anomaly-detection",
                   "datamining",
@@ -784,7 +784,7 @@
                 "open_issues": 1,
                 "owner": "safe-graph",
                 "repo": "DGFraud",
-                "stars": 766,
+                "stars": 768,
                 "topics": [
                   "anomaly-detection",
                   "datamining",
@@ -1041,7 +1041,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T09:25:23.975Z",
+    "last_updated": "2027-01-02T14:51:24.659Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of data mining papers about fraud detection.",
@@ -1050,10 +1050,10 @@
       "language": "Python",
       "license": "CC0-1.0",
       "last_commit": "2026-01-05T12:28:59Z",
-      "open_issues": 3,
+      "open_issues": 4,
       "owner": "benedekrozemberczki",
       "repo": "awesome-fraud-detection-papers",
-      "stars": 1846,
+      "stars": 1852,
       "topics": [
         "churn",
         "classification",
